@@ -228,6 +228,6 @@ plano('python.png', 'plane-container1');
 plano('cern.png', 'plane-container2');
 plano('IngJr.jpeg', 'plane-container3');
 plano('Tamaulipas.jpeg', 'plane-container4');
-plano('RChallenge.jpeg', 'plane-container5');
+plano('RChallenge.png', 'plane-container5');
 //este comentario es para un commit en github pages :)
 
