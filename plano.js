@@ -226,4 +226,8 @@ function plano(img, containerId, expandable = true) {
 plano('Screenshot_20261003_171804.png', 'plane-container');
 plano('python.png', 'plane-container1');
 plano('cern.png', 'plane-container2');
+plano('IngJr.jpeg', 'plane-container3');
+plano('Tamaulipas.jpeg', 'plane-container4');
+plano('RChallenge.jpeg', 'plane-container5');
+
 
